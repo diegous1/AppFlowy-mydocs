@@ -91,7 +91,7 @@ validator.workspace = true
 rayon.workspace = true
 tiktoken-rs = "0.6.0"
 unicode-segmentation = "1.9.0"
-aws-sdk-s3 = { version = "1.36.0", features = [
+aws-sdk-s3 = { version = "1.64.0", features = [
   "behavior-version-latest",
   "rt-tokio",
 ] }
