@@ -7,7 +7,7 @@ edition = "2021"
 
 [dependencies]
 x25519-dalek = { version = "2.0.0", features = ["getrandom"] }
-rand = "0.8.5"
+rand = "0.8.6"
 hex = "0.4.3"
 anyhow.workspace = true
 aes-gcm = { version = "0.10.3" }
